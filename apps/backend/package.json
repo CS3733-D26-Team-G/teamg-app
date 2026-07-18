@@ -19,7 +19,7 @@
     "@repo/db": "workspace:*",
     "@repo/zod": "workspace:*",
     "@supabase/supabase-js": "^2.103.0",
-    "adm-zip": "^0.5.17",
+    "adm-zip": "^0.6.0",
     "cookie-parser": "^1.4.7",
     "cors": "^2.8.6",
     "dotenv": "^17.4.1",
